@@ -1,11 +1,9 @@
-准备编译环境：
-MinGW：I686-8.1.0-release-posix-dwarf-rt_v6-rev0
+#工程目标
+ 
+工程的第一个目标是实现一个码表功能！！！
 
-GCC：gcc-arm-none-eabi-10.3-2021.10-win32
-
-OPENOCD：openocd-20201228
-
-配置环境变量
-![image](https://github.com/ChaseChen2024/STM32F407ZGT/assets/74644278/277656b6-54b5-4135-b23c-79d7e8b5e54d)
-
-在makefile工程路径下打开命令行，使用make进行编译，make download进行下载
+为实现码表功能，工程需要支持以下功能：
+1. 屏幕+LVGL    实现界面交互
+2. GPS         实现定位、测速、运动轨迹
+3. WIFI+蓝牙    实现本地无线调试参数
+4. 后续在添加其他功能
